@@ -1,6 +1,3 @@
--- SecureBookStore Database Schema
--- Import this file in phpMyAdmin or: mysql -u root < sql/bookstore.sql
-
 CREATE DATABASE IF NOT EXISTS secure_bookstore
     CHARACTER SET utf8mb4
     COLLATE utf8mb4_unicode_ci;
@@ -65,6 +62,7 @@ CREATE TABLE user_purchases (
 
 -- Single admin account (register creates normal users with role "user" only)
 -- Email: admin@bookstore.com  |  Password: Admin@1234
+
 INSERT INTO users (full_name, email, password, role) VALUES
 (
     'Administrator',
